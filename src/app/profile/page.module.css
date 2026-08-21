@@ -1,0 +1,97 @@
+.container {
+  padding: 2rem 0;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.card {
+  padding: 2.5rem;
+  margin-top: 2rem;
+}
+
+.title {
+  font-size: 2rem;
+  margin-bottom: 2rem;
+  color: var(--primary-color);
+  text-align: center;
+}
+
+.profileSection {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2rem;
+}
+
+.imageUploadWrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+}
+
+.avatarContainer {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  background: rgba(15, 23, 42, 0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  border: 2px solid var(--primary-color);
+  position: relative;
+}
+
+.noAvatar {
+  color: #64748b;
+  font-size: 1rem;
+}
+
+.uploadInput {
+  display: none;
+}
+
+.uploadLabel {
+  background: rgba(59, 130, 246, 0.2);
+  color: #60a5fa;
+  padding: 0.5rem 1rem;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 0.9rem;
+  transition: all 0.2s ease;
+}
+
+.uploadLabel:hover {
+  background: rgba(59, 130, 246, 0.3);
+}
+
+.userInfo {
+  width: 100%;
+  background: rgba(15, 23, 42, 0.3);
+  padding: 2rem;
+  border-radius: 12px;
+}
+
+.infoGroup {
+  margin-bottom: 1.5rem;
+}
+
+.infoGroup:last-child {
+  margin-bottom: 0;
+}
+
+.label {
+  display: block;
+  font-size: 0.85rem;
+  color: #94a3b8;
+  margin-bottom: 0.5rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.value {
+  font-size: 1.1rem;
+  color: var(--text-color);
+  font-weight: 500;
+}
